@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Тренажёр скорости печати</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Тренажёр скорости печати</h1>
+        <p>Напечатай правильно все пять слов!</p>
+        <h2 id="word">Нажми «Начать»</h2>
+        <input type="text" id="input" placeholder="Введи слово" disabled>
+        <button id="check" disabled>Проверить</button>
+        <button id="start">Начать</button>
+        <button id="restart">Начать заново</button>
+        <p id="message"></p>
+
+        <div class="stats">
+            <p>Правильно: <span id="correct">0</span></p>
+            <p>Ошибки: <span id="errors">0</span></p>
+            <p>Время: <span id="timer">0</span> сек.</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
